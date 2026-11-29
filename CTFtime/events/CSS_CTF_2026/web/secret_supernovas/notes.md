@@ -1,0 +1,13 @@
+# 📝 RECON NOTES: Secret Supernovas (WEB)
+- **Challenge ID:** 40 (Web - 210 pts)
+- **Target URL:** http://34.116.80.78:9982/
+- **Technology Stack:** SvelteKit + GraphQL Backend
+- **Attack Chain & Vulnerability Mechanics:**
+  - `/login` provides guest credentials `cadet / star`.
+  - Submitting login grants session cookie `session=...`.
+  - Client JS chunk `nodes/2.C521ycad.js` queries `POST /graphql`.
+  - Performing GraphQL Introspection reveals unmapped relation field: `Star.owner` -> `Person { id first_name last_name description date_of_birth }`.
+  - The UI hid owner information, but sending a direct GraphQL request querying `owner.description` exposed sensitive metadata.
+  - Star `Black Canary` (ID 5) has owner `Laurel Lance` whose description field contains the flag: `CSSCTF{we_l000ve_grafs}`.
+- **Flag Captured:** `CSSCTF{we_l000ve_grafs}`
+- **Submission Status:** Correct (+210 pts)

@@ -1,0 +1,20 @@
+# 📝 RECON NOTES: silicon_snare (HARDWARE: REVERSE ENGINEERING)
+- **Target URL / Host:** https://ctf.cybersecurity.sydney/challenges
+- **Challenge Name:** Silicon Snare
+- **Category:** Hardware: Reverse Engineering
+- **Platform:** CSS CTF Semester 2 2026: Return of Nexus
+- **Artifacts:** `src/schematic.png`, `src/schematic.svg`
+- **Objective:** Determine the 32 input bits (I00 to I31) that activate the OVERRIDE center circle (logic high 1).
+- **Core Gates:**
+  - Flow gate: `Y = A AND B`
+  - Negate gate: `Y = NOT A`
+  - Merge gate: `Y = A XOR B`
+  - Shift gate: `Y0 = A OR B`, `Y1 = A AND NOT B` (pointed = A/Y0, flat = B/Y1)
+- **Architecture:**
+  - 32-bit perimeter inputs: `I00` to `I31`
+  - Ring of 32 merge gates: `m_k = I_k XOR I_{(k+7)%32}`
+  - Symmetrical 4-quadrant conjunction tree leading to central Flow gate `f13` into `OVERRIDE`.
+- **Solution (Z3):**
+  - Bits: `[0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 0, 0, 1, 1, 0, 1, 0, 1, 0, 0, 1, 1]`
+  - ASCII: `P A S S` (`0x50 0x41 0x53 0x53`)
+  - Flag: `CSSCTF{01010000010000010101001101010011}`

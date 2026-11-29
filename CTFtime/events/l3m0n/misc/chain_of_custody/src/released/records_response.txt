@@ -1,0 +1,52 @@
+CALIFORNIA BUREAU OF INVESTIGATION
+Records -- Response to request RR-2026-0931
+======================================================================
+
+To        Cold Case Review Unit, case 06-1147
+Request   Anything held under the name CLARA HOLLOWAY
+Date      Thu 24 Sep 2026
+
+One record matches.
+
+FP-08-0212 is a found-property record. In March 2008 Harvest Mail & Parcel,
+on Cherokee Lane in Lodi, brought in the contents of its box 118. The box
+had been rented in June 2006 by a CLARA HOLLOWAY, paid up to the end of
+November 2006, and never emptied. The owner brought the contents in after
+he recognised the renter in a newspaper photograph taken a year after her
+death. The record was never linked to a case. It is linked to 06-1147 as
+of today.
+
+The box held two spiral notebooks, three audio cassettes, an envelope of
+photocopies with a CD-R of the same pages, and an envelope of photographs.
+The Imaging Section made digital copies on Fri 14 Mar 2008, and the
+physical items went to evidence store B2. They were lost when B2 flooded
+in 2011. The digital copies are all that is left.
+
+The item history (FP-08-0212_item_history.csv) shows every file checked in
+2014 and again when the collection moved to ARCHIVE/NG in 2019. Neither
+check found a file that had changed since the day it was made.
+
+The review asked for more than the item history. Also attached:
+
+  lab_note.txt, REC-IMG-03_*.csv
+      Until August 2014 the files lived on REC-IMG-03, the Imaging
+      Section's workstation. When it was retired its drive was imaged and
+      the image kept. The Digital Forensics Section has exported what the
+      image holds for the last week the workstation was in service. The
+      lab's note describes the exports.
+
+  annex_door_log.csv
+      Facilities Security's door log for the Records annex for the same
+      week: the annex main door, the Imaging Room, where REC-IMG-03
+      stood, and the records vault. Times are as the door controller
+      keeps them, local.
+
+  integrity_finding.sealed
+      If the review believes a file in FP-08-0212 was changed after it was
+      made, the Integrity Unit will open a finding on two things: when
+      that file's contents were really last changed, local time to the
+      second (YYYY-MM-DD HH:MM:SS), and the name of the person who
+      changed it, as the door log gives it. The finding is sealed on
+      those two things. Open it with the release tool, as before.
+
+-- CBI Records

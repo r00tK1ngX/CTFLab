@@ -1,0 +1,14 @@
+# 📝 RECON NOTES: compiled (REVERSE)
+- **Target File:** `src/Compiled`
+- **Origin:** TryHackMe Room "Compiled" (`https://tryhackme.com/room/compiled`)
+- **Format:** ELF 64-bit LSB pie executable, x86-64, not stripped
+- **Platform:** CTFd (Challenge ID: 14 - [DEMO] Compiled)
+- **Triage & Analysis:**
+  - `strings` displays `Password: `, `DoYouEven%sCTF`, `__dso_handle`, `_init`, `Correct!`, `Try again!`.
+  - Disassembly of `main`:
+    - At start, loads stack bytes `StringsIsForNoobs` to decoy researchers.
+    - Uses `scanf("DoYouEven%sCTF", buffer)` to capture the inner string into `[rbp-0x20]`.
+    - Compares `buffer` with `_init` via `strcmp`.
+    - Providing `DoYouEven_init` makes `scanf` parse `DoYouEven` as prefix and `_init` into buffer, satisfying `strcmp(buffer, "_init") == 0`.
+    - Binary outputs `Password: Correct!`.
+- **Flag Captured:** `DoYouEven_init`

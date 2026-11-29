@@ -1,0 +1,9 @@
+record,entry_time,action,detail,entered_by,reference
+FP-08-0212,2008-03-11 14:20,RECEIVED,"Surrendered by Harvest Mail & Parcel, S. Cherokee Lane, Lodi: contents of rented box 118, holder of record CLARA HOLLOWAY, rental lapsed 30 Nov 2006. Two spiral notebooks, three audio cassettes, an envelope of photocopies with a CD-R of the same pages, an envelope of photographs. Linked case: none entered.",rpruitt,
+FP-08-0212,2008-03-14 15:56,IMAGED,"49 files to REC-IMG-03, D:\FoundProperty\FP-08-0212: notebook 1 (16 pp), notebook 2 (14 pp), cassettes (6 sides), photocopies (8, copied from the CD-R), photographs (4), inventory. Files set read-only. Manifest recorded.",imaging,manifest md5 ccadcb6435b73417a54455b5910ec612
+FP-08-0212,2008-03-14 16:40,TO STORE,"Physical items to evidence store B2, shelf 14-C.",imaging,
+FP-08-0212,2011-06-14 07:00,DAMAGE,Evidence store B2 flooded. Physical items lost. Digital copies on REC-IMG-03 unaffected.,system,
+FP-08-0212,2014-08-02 23:34,INTEGRITY CHECK,PASSED. No file changed since imaging. Manifest re-baselined.,jkeller,manifest md5 28baa7b2a810244151f2c9f13d1ea4a5; check ref L3m0n{n0th1ng_h3r3_h4s_ch4ng3d}
+FP-08-0212,2014-08-05 08:10,MOVED,REC-IMG-03 retired (hardware refresh). Library copied to REC-IMG-05. Retired drive imaged and kept: REC-IMG-03_20140805.E01.,dsolis,
+FP-08-0212,2019-03-11 03:00,MIGRATED,"Migrated to ARCHIVE/NG. Manifest checked against baseline: PASSED. 49 files, none modified after 2008-03-14.",archive_ng,manifest md5 28baa7b2a810244151f2c9f13d1ea4a5
+FP-08-0212,2026-09-24 09:12,RELEASED,"Name search, cold case review (request RR-2026-0931). Linked to case 06-1147.",records,

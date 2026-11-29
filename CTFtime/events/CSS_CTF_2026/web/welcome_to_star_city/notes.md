@@ -1,0 +1,13 @@
+# 📝 RECON NOTES: Welcome to Star City (WEB)
+- **Target URL / Host:** http://34.116.80.78:9981/
+- **Platform:** CTFd (Challenge ID: 38 - Welcome to Star City)
+- **Points:** 50 (Dynamic)
+- **Description:** "Welcome to Star City. Home of stars galore. But is there more to be seen than meets the eye?"
+- **Technology Stack:** Nginx + Static HTML/CSS
+- **Vulnerability Mechanics:**
+  - `index.html` loads `<link rel="stylesheet" href="style.css">`.
+  - Examining the end of `style.css` reveals a hidden CSS comment: `/*Q1NTQ1RGJTdCd2VfQlUxTFRfdGhpc19jaXR5X2Zyb21fcjBja19hbmRfUjAxMSU3RA*/`.
+  - Base64-decoding the string produces URL-encoded text: `CSSCTF%7Bwe_BU1LT_this_city_from_r0ck_and_R011%7D`.
+  - URL-decoding yields the official flag: `CSSCTF{we_BU1LT_this_city_from_r0ck_and_R011}`.
+- **Flag Captured:** `CSSCTF{we_BU1LT_this_city_from_r0ck_and_R011}`
+- **Submission Status:** Correct (HTTP 200 via /api/v1/challenges/attempt)

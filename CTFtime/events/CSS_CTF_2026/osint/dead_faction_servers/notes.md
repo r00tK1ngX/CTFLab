@@ -1,0 +1,16 @@
+# 📝 RECON NOTES: DEAD FACTION SERVERS (OSINT)
+- **Starting Handle:** `bobdev508`
+- **Platform:** GitHub (`https://github.com/bobdev508`)
+- **Repositories Identified:**
+  - `bobdev508/decoy-project`: Contains fake flag `CTF{th1s_1s_n0t_th3_r34l_fl4g}` (planted decoy).
+  - `bobdev508/dashboard-app`:
+    - Contains fake flags in `app.py` (`CTF{n0t_qu1t3_1t}`) and `utils.py` (`CTF{4ls0_n0t_r34l}`).
+    - Commit `be82c69` / `99291d3`: Deleted `.env.local` containing `SECRET_PART=Q1NTQ1RGe3VfZzA=`.
+      - Base64 decode: `CSSCTF{u_g0`.
+    - Branch `experimental/auth-rework` commit `b72b7ff`: File `auth_notes.md` containing `bypass_suffix = "t_130d_508}"`.
+- **Flag Synthesis:**
+  - Part 1: `CSSCTF{u_g0`
+  - Part 2: `t_130d_508}`
+  - Combined: `CSSCTF{u_g0t_130d_508}`.
+- **CTFd Challenge ID:** 5 (Value: 10 pts).
+- **Status:** Correct (+10 pts).

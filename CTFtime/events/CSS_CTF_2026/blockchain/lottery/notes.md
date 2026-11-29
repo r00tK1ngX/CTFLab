@@ -1,0 +1,14 @@
+# 📝 RECON NOTES: lottery (BLOCKCHAIN)
+- **Target URL / Host:** 34.116.80.78
+- **Port / Service:** 31338 (Netcat instance dispatcher)
+- **Ticket / Team Name:** `DTU_CTF` (case-sensitive)
+- **Contract Source Files:** `Lottery.sol`, `Setup.sol`
+- **Solidity Version:** `^0.8.19`
+- **Initial Clues / Root Cause:**
+  - `Lottery.random()` derives pseudo-randomness from `blockhash(block.number - 1)`, `block.timestamp`, and `block.difficulty`.
+  - All these parameters are deterministically known and identical for all contract invocations within the same block / transaction.
+  - Furthermore, `random()` is declared `public view`, allowing external contracts to query the exact random number.
+  - The `guess()` function does not enforce 1 guess per block or EOA origin (`tx.origin == msg.sender`), permitting an attack contract to invoke `guess()` 10 consecutive times within its constructor in a single transaction.
+  - `winner` variable is set to `msg.sender` (the exploit contract address), which satisfies `Setup.isSolved()` (`winner != address(0)`).
+- **Flag Format:** `CSSCTF{CSS{...}}`
+- **Captured Flag:** `CSSCTF{CSS{U5E_4_R4ND0M_FUNCT10N}}`

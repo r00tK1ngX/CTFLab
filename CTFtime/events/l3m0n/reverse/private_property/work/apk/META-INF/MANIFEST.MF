@@ -1,0 +1,35 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: 546OdDRhEnW4nzuVnqqfUV7rJ48=
+
+Name: assets/vault.bin
+SHA1-Digest: DgpU7X5Wfq+2trNP3c4YMqCKPNM=
+
+Name: classes.dex
+SHA1-Digest: Uad9Igmb5FFObeKa+8s3Q4Kz9nw=
+
+Name: lib/arm64-v8a/libprivate_property_core.so
+SHA1-Digest: SCkqa2D4jwfrXnTRUsf633zLAjA=
+
+Name: lib/x86_64/libprivate_property_core.so
+SHA1-Digest: 8vQEP0+2x94tX0fLe2RnK9j8g/w=
+
+Name: res/drawable-hdpi-v4/ic_launcher.png
+SHA1-Digest: xLsNCgefqx2N18eyL06acp7A0mo=
+
+Name: res/drawable-mdpi-v4/ic_launcher.png
+SHA1-Digest: dIky5D6W/+jdICiUKIoW7hTrDlI=
+
+Name: res/drawable-xhdpi-v4/ic_launcher.png
+SHA1-Digest: ZXcQMv3xRt3rLEB+DFXzCvAFK/c=
+
+Name: res/drawable-xxhdpi-v4/ic_launcher.png
+SHA1-Digest: hSeGWJIOkaS4oBm+fjycCTZ0Pb8=
+
+Name: res/drawable/ic_launcher.png
+SHA1-Digest: ZXcQMv3xRt3rLEB+DFXzCvAFK/c=
+
+Name: resources.arsc
+SHA1-Digest: u/SntstN20/BDYPoeml8MgvogCs=
+

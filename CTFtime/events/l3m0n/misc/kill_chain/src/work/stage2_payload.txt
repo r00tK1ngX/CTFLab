@@ -1,0 +1,12 @@
+=== L3m0n Corp :: recovered stego note ===
+Nice, you got past the passphrase. Two things:
+
+FRAG2=355c17fc
+
+NEXT: this badge is carrying more than pixels. Carve the file
+(binwalk / foremost / it's an appended archive) to pull the field
+"agent" binary out of it. Feed FRAG2 to the agent as its unlock
+token to get FRAG3.
+
+(reminder: only fragments in the FRAG#=... format are real. any
+full L3m0n{...} string you find lying around is a decoy.)

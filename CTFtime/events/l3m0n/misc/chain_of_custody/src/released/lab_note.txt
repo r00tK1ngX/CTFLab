@@ -1,0 +1,38 @@
+CBI DIGITAL FORENSICS SECTION                       REQUEST RR-2026-0931
+Exports from retained drive image REC-IMG-03_20140805.E01
+======================================================================
+
+Source     REC-IMG-03, Records Imaging Section workstation. Retired
+           Tue 05 Aug 2014, hardware refresh.
+Image      REC-IMG-03_20140805.E01. Acquired 05 Aug 2014 08:40 by IT
+           Services from the removed drive, write-blocked. Hashes verified
+           at acquisition and again on 23 Sep 2026.
+System     Windows 7 Enterprise SP1, 64-bit.
+Volumes    C:  SYSTEM   NTFS  \Device\HarddiskVolume2  serial 5C3A-91F2
+           D:  IMAGING  NTFS  \Device\HarddiskVolume3  serial A2E7-C014
+           The imaging library is on D:. Found property is under
+           D:\FoundProperty.
+
+Host clock, from the SYSTEM hive
+(ControlSet001\Control\TimeZoneInformation):
+    TimeZoneKeyName               Pacific Standard Time
+    Bias                          480
+    StandardBias                  0
+    DaylightBias                  -60
+    ActiveTimeBias                420
+    StandardStart                 month 11, week 1, Sunday, 02:00
+    DaylightStart                 month 3, week 2, Sunday, 02:00
+    DynamicDaylightTimeDisabled   0
+
+Exports, each tool's default CSV output:
+    REC-IMG-03_D_MFT.csv          D:\$MFT, MFTECmd. Entries under
+                                  .\FoundProperty only.
+    REC-IMG-03_D_UsnJrnl_J.csv    D:\$Extend\$UsnJrnl:$J, MFTECmd, paths
+                                  resolved against D:\$MFT. Records under
+                                  .\FoundProperty, from 28 Jul 2014 00:00
+                                  to the end of the journal.
+    REC-IMG-03_C_Prefetch.csv     C:\Windows\Prefetch, PECmd. Every .pf file.
+
+The tools write every time in UTC, and so do these exports.
+
+-- Examiner, DFS-07

@@ -1,0 +1,1 @@
+/home/r00tK1ngX/CTFLab/CTFtime/chall-init.sh

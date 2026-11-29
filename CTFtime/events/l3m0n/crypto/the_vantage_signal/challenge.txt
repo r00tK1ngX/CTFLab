@@ -1,0 +1,116 @@
+TRANSMISSION LOG -- VANTAGE ARRAY, STATION 12
+==============================================
+
+Vantage Array Station 12 caught something at oh-four-hundred that its own
+star charts said couldn't be there: a signal bearing the exact spectral
+signature of a star catalogued as extinguished nine cycles ago. The array
+logged it seven times, each pass identical down to the millisecond, as if
+something out there had learned to loop rather than speak.
+
+Officers on the overnight watch described the carrier as "layered wrong" --
+not noisy, but composed, like seven instruments recorded in the same room
+and never mixed down. Whoever built this signal wanted every voice kept
+separate, and wanted you to notice that they were separate.
+
+Instruments recorded six distinct encodings folded one after another, never
+overlapping, each closing exactly where the next began. The outer shell
+reads like coordinates plotted on a small, patient grid -- row, then
+column, over and over. Beneath it, the second voice repeats itself in a rhythm that
+never quite lines up with the one before, as though it were orbit a key
+rather than using one. A third voice mirrors each of its own symbols
+against a twin from the far end of its alphabet -- except this alphabet is
+stranger than the one you learned in school. A fourth voice is pure static
+until you remember the array itself told you what to subtract. A fifth
+voice hides its words inside a field of lookalike noise, legible only at
+the intervals the sky itself was pointing to. A sixth voice runs every
+symbol through a private equation, one curve applied uniformly, whose two
+constants the array's own log already wrote down for you.
+
+Deep in the log, one final annotation was left by whoever manned the
+console that night, half-joking, half-not: "You won't hear the last voice
+by decoding anything. You'll hear it by noticing what this report already
+told you about itself -- read it again, from the top, and count only what
+stands at the front of the room."
+
+OBJECTIVE: Recover the transmission's final flag. Format: L3m0n{}
+
+----------------------------------------------------------------------
+
+METADATA (as captured)
+-----------------------
+SOURCE COORDINATES (R.A./Dec.) ...... 04h 30m / -12 15'
+NOISE FLOOR .......................... 0x2A (constant, unexplained)
+REPETITIONS DETECTED .................. 7
+ALPHABET WARNING ...................... standard letter-only tools may
+                                          not apply to any of the six voices
+                                          below -- all six share one
+                                          36-symbol alphabet: a-z then 0-9,
+                                          in that order.
+VOICE-SIX AFFINE CONSTANTS (a, b) ..... 5, 8  (mod 36)
+ASSEMBLY NOTE .......................... once every voice below is
+                                          decoded, concatenate the six
+                                          results directly -- no separator
+                                          between them -- in the order the
+                                          voices are numbered (one through
+                                          six), before doing anything else
+                                          with them.
+INTEGRITY TAG (base64) ............... Q1RGe05PVF9USEVfUkVBTF9GTEFHX0tFRVBfTE9PS0lOR30=
+
+(Analyst's note: this tag decodes cleanly with any standard base64 tool.
+Whatever it says, it was logged separately from the six voices above --
+draw your own conclusions about whether it's part of the signal at all.)
+
+----------------------------------------------------------------------
+
+FRAGMENT ONE -- the outer voice
+--------------------------------
+66 88 65 99 77 65 15
+
+(Analyst's note: three of these pairs don't correspond to any real cell on
+a small grid. Static, probably. The rest come as tidy little row/column
+pairs, if you set one up.)
+
+FRAGMENT TWO -- the second voice
+----------------------------------
+LNEFU
+
+(Analyst's note: a repeating-key cipher. The metadata block above already
+gives you the seed -- no need to guess it.)
+
+FRAGMENT THREE -- the third voice
+------------------------------------
+18DA77CF6
+
+(Analyst's note: symbol frequency in this block doesn't match plain
+English -- but it doesn't look random either. Something is being
+mirrored, symbol for symbol, across the full 36-symbol alphabet.)
+
+FRAGMENT FOUR -- the fourth voice
+------------------------------------
+1c4e13
+
+(Analyst's note: the array's own noise floor reading is exactly the key
+you need here -- nothing more to derive.)
+
+FRAGMENT FIVE -- the fifth voice
+-----------------------------------
+HBR6OIGIF1CJFNOIB9MC0O2A
+
+(Analyst's note: the source coordinates gave a right ascension of 4 hours.
+Analysts joked that the array wanted us to count in fours -- and to start
+counting at four, not zero.)
+
+FRAGMENT SIX -- the sixth voice
+-----------------------------------
+72S7X
+
+(Analyst's note: an affine cipher, mod 36. Its two constants are already
+logged in the metadata block above -- this one doesn't need a search
+either.)
+
+----------------------------------------------------------------------
+
+THE FINAL VOICE
+-----------------
+No ciphertext accompanies this one. Re-read the transmission log above.
+The console operator's parting words are the only clue you get.

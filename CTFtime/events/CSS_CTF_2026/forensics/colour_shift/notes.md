@@ -1,0 +1,12 @@
+# 📝 RECON NOTES: Colour Shift (Steganography / Forensics)
+- **Target URL:** https://ctf.cybersecurity.sydney/challenges
+- **Challenge ID:** 17
+- **Category:** Steganography / Forensics
+- **Points:** 45 pts
+- **Flag Format:** CSSCTF{...}
+- **Description:** "In 1666 Issac Newton split light into their compositve wavelengths. Can you?"
+- **Artifact:** colorshiftctf.bmp (599x602 BMP image, 1,083,738 bytes)
+- **Visual Motif:** Newton's prism / Pink Floyd Dark Side of the Moon light dispersion.
+- **Vulnerability / Technique:** Sub-perceptual text watermarking in the dark bottom region (rows 300-600) on the Red channel. High-amplitude baseline subtraction (deviation x30) exposes "CSSCTF{SHINE_ON}".
+- **Cultural Reference:** Pink Floyd's iconic track "Shine On You Crazy Diamond" from the album *Wish You Were Here*, combined with the *Dark Side of the Moon* prism cover artwork.
+- **Final Flag:** `CSSCTF{SHINE_ON}`

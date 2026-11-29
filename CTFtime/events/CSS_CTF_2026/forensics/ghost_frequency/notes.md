@@ -1,0 +1,30 @@
+# 📝 RECON NOTES: Ghost Frequency (FORENSICS)
+- **Challenge ID:** 18 (Forensics - 344 pts - Hard)
+- **Attachments:** `KBR17_blackbox.wav` (WAV 16-bit Stereo PCM @ 48000 Hz, 115.2s, 22MB).
+- **Protocol & Artifact Breakdown:**
+  - **Channel 1 (Left - Visual Diagnostics):**
+    - Encoded in Slow Scan Television (SSTV) format (Martin M1, ~114s).
+    - Decoded via Python `sstv` package to image `sstv_ch1.wav_0.png`.
+    - Image revealed telemetry parameters:
+      - `PACKET BUS: BELL202 / 1200 / 8N1`
+      - `DATA FIELD: BASE64  BLOCK=1024`
+      - `ARCHIVE: GZIP  MAGIC=1F8B`
+      - `ARCHIVE_BYTES: 5757`
+      - `FEC A: D0 ^ D1 ^ D2 ^ D3 = PA`
+      - `FEC B: D4 ^ D5 ^ D6 ^ D7 = PB`
+      - `AUTHORITATIVE CRC32: D0 A66FEFC8, D1 7C3DCD2A, D2 1812F5CD, D3 BB1810C0, D4 D6CCE79E, D5 6B9F6550, D6 2A18C562, D7 3D924BBF`
+      - `RETRIES MAY CONTAIN STALE DATA. TRIM REASSEMBLY TO ARCHIVE_BYTES.`
+  - **Channel 2 (Right - Low-Rate Packet Telemetry):**
+    - Bell 202 AFSK audio modulation: Mark = 1200 Hz (bit 1), Space = 2200 Hz (bit 0), Center = 1700 Hz.
+    - Baud rate: 1200 baud -> 40 samples per bit @ 48000 Hz.
+    - Demodulated via Hilbert transform instantaneous frequency discrimination + UART 8N1 framer.
+    - Extracted 10 packets for SESSION NX-771:
+      - D0, D1, D3, PA received (D2 missing, recovered via `D2 = D0 ^ D1 ^ D3 ^ PA`).
+      - D4, D6 (retry 1 stale with CRC C04CF7F5, retry 2 authoritative with CRC 2A18C562), D7, PB received (D5 missing, recovered via `D5 = D4 ^ D6 ^ D7 ^ PB`).
+  - **Archive Reconstruction:**
+    - Concatenated D0..D7 -> 8192 bytes, sliced to 5757 bytes.
+    - Replaced zeroed header bytes `00 00` with gzip magic `1F 8B`.
+    - Decompressed gzip stream to 10240 bytes POSIX tar archive.
+    - Extracted `NX-771/final_message.txt`.
+- **Flag Captured:** `CSSCTF{th3_gh0st_fr3qu3ncy_w4s_n3v3r_s1l3nt}`
+- **Submission Status:** Correct (+344 pts)

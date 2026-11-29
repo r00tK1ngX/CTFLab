@@ -1,0 +1,1090 @@
+/* ==== _DT_INIT @ 00401000 ==== */
+
+void _DT_INIT(void)
+
+{
+  if (PTR___gmon_start___00403ff8 != (undefined *)0x0) {
+    (*(code *)PTR___gmon_start___00403ff8)();
+  }
+  return;
+}
+
+
+
+/* ==== FUN_00401020 @ 00401020 ==== */
+
+void FUN_00401020(void)
+
+{
+  (*(code *)PTR_00404010)();
+  return;
+}
+
+
+
+/* ==== free @ 00401030 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void free(void *__ptr)
+
+{
+  (*(code *)PTR_free_00404018)();
+  return;
+}
+
+
+
+/* ==== puts @ 00401040 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int puts(char *__s)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_puts_00404020)();
+  return iVar1;
+}
+
+
+
+/* ==== fread @ 00401050 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+size_t fread(void *__ptr,size_t __size,size_t __n,FILE *__stream)
+
+{
+  size_t sVar1;
+  
+  sVar1 = (*(code *)PTR_fread_00404028)();
+  return sVar1;
+}
+
+
+
+/* ==== fclose @ 00401060 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int fclose(FILE *__stream)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_fclose_00404030)();
+  return iVar1;
+}
+
+
+
+/* ==== __stack_chk_fail @ 00401070 ==== */
+
+void __stack_chk_fail(void)
+
+{
+  (*(code *)PTR___stack_chk_fail_00404038)();
+  return;
+}
+
+
+
+/* ==== setbuf @ 00401080 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void setbuf(FILE *__stream,char *__buf)
+
+{
+  (*(code *)PTR_setbuf_00404040)();
+  return;
+}
+
+
+
+/* ==== system @ 00401090 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int system(char *__command)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_system_00404048)();
+  return iVar1;
+}
+
+
+
+/* ==== printf @ 004010a0 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int printf(char *__format,...)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_printf_00404050)();
+  return iVar1;
+}
+
+
+
+/* ==== strnlen @ 004010b0 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+size_t strnlen(char *__string,size_t __maxlen)
+
+{
+  size_t sVar1;
+  
+  sVar1 = (*(code *)PTR_strnlen_00404058)();
+  return sVar1;
+}
+
+
+
+/* ==== srand @ 004010c0 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void srand(uint __seed)
+
+{
+  (*(code *)PTR_srand_00404060)();
+  return;
+}
+
+
+
+/* ==== putc @ 004010d0 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int putc(int __c,FILE *__stream)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_putc_00404068)();
+  return iVar1;
+}
+
+
+
+/* ==== getchar @ 004010e0 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int getchar(void)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_getchar_00404070)();
+  return iVar1;
+}
+
+
+
+/* ==== malloc @ 004010f0 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void * malloc(size_t __size)
+
+{
+  void *pvVar1;
+  
+  pvVar1 = (void *)(*(code *)PTR_malloc_00404078)();
+  return pvVar1;
+}
+
+
+
+/* ==== fopen @ 00401100 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+FILE * fopen(char *__filename,char *__modes)
+
+{
+  FILE *pFVar1;
+  
+  pFVar1 = (FILE *)(*(code *)PTR_fopen_00404080)();
+  return pFVar1;
+}
+
+
+
+/* ==== __isoc99_scanf @ 00401110 ==== */
+
+void __isoc99_scanf(void)
+
+{
+  (*(code *)PTR___isoc99_scanf_00404088)();
+  return;
+}
+
+
+
+/* ==== sprintf @ 00401120 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int sprintf(char *__s,char *__format,...)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_sprintf_00404090)();
+  return iVar1;
+}
+
+
+
+/* ==== rand @ 00401130 ==== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int rand(void)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_rand_00404098)();
+  return iVar1;
+}
+
+
+
+/* ==== entry @ 00401140 ==== */
+
+void processEntry entry(undefined8 param_1,undefined8 param_2)
+
+{
+  undefined1 auStack_8 [8];
+  
+  (*(code *)PTR___libc_start_main_00403ff0)
+            (FUN_00401c0c,param_2,&stack0x00000008,FUN_00401e50,FUN_00401eb0,param_1,auStack_8);
+  do {
+                    /* WARNING: Do nothing block with infinite loop */
+  } while( true );
+}
+
+
+
+/* ==== FUN_00401170 @ 00401170 ==== */
+
+void FUN_00401170(void)
+
+{
+  return;
+}
+
+
+
+/* ==== FUN_00401180 @ 00401180 ==== */
+
+/* WARNING: Removing unreachable block (ram,0x0040118d) */
+/* WARNING: Removing unreachable block (ram,0x00401197) */
+
+void FUN_00401180(void)
+
+{
+  return;
+}
+
+
+
+/* ==== FUN_004011b0 @ 004011b0 ==== */
+
+/* WARNING: Removing unreachable block (ram,0x004011cf) */
+/* WARNING: Removing unreachable block (ram,0x004011d9) */
+
+void FUN_004011b0(void)
+
+{
+  return;
+}
+
+
+
+/* ==== _FINI_0 @ 004011f0 ==== */
+
+void _FINI_0(void)
+
+{
+  if (DAT_004040e8 == '\0') {
+    FUN_00401180();
+    DAT_004040e8 = 1;
+    return;
+  }
+  return;
+}
+
+
+
+/* ==== _INIT_0 @ 00401220 ==== */
+
+void _INIT_0(void)
+
+{
+  FUN_004011b0();
+  return;
+}
+
+
+
+/* ==== FUN_00401226 @ 00401226 ==== */
+
+void FUN_00401226(char *param_1,uint param_2)
+
+{
+  int iVar1;
+  char *local_20;
+  char local_d;
+  int local_c;
+  
+  printf("Enter a string of %d characters: ",(ulong)param_2);
+  local_c = 0;
+  local_20 = param_1;
+  while( true ) {
+    if ((int)param_2 <= local_c) {
+      do {
+        iVar1 = getchar();
+      } while ((char)iVar1 != '\n');
+      *local_20 = '\0';
+      return;
+    }
+    iVar1 = getchar();
+    local_d = (char)iVar1;
+    while (local_d == '\n') {
+      iVar1 = getchar();
+      local_d = (char)iVar1;
+    }
+    if (local_d == -1) break;
+    *local_20 = local_d;
+    local_c = local_c + 1;
+    local_20 = local_20 + 1;
+  }
+  return;
+}
+
+
+
+/* ==== sleep @ 004012b3 ==== */
+
+uint sleep(uint __seconds)
+
+{
+  long in_FS_OFFSET;
+  char local_28 [24];
+  long local_10;
+  
+  local_10 = *(long *)(in_FS_OFFSET + 0x28);
+  sprintf(local_28,"sleep %d",(ulong)__seconds);
+  system(local_28);
+  if (local_10 != *(long *)(in_FS_OFFSET + 0x28)) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return 0;
+}
+
+
+
+/* ==== FUN_0040130f @ 0040130f ==== */
+
+void FUN_0040130f(long param_1)
+
+{
+  undefined4 local_c;
+  
+  for (local_c = 0; local_c < 0x12; local_c = local_c + 1) {
+    *(undefined8 *)(param_1 + (long)local_c * 0x10) = 0;
+    *(int *)(param_1 + (long)local_c * 0x10 + 8) = local_c;
+    *(undefined4 *)(param_1 + (long)local_c * 0x10 + 0xc) = 0;
+  }
+  return;
+}
+
+
+
+/* ==== FUN_0040137f @ 0040137f ==== */
+
+undefined8 FUN_0040137f(long param_1)
+
+{
+  uint uVar1;
+  undefined8 uVar2;
+  void *pvVar3;
+  long in_FS_OFFSET;
+  uint local_28;
+  int local_24;
+  long local_20;
+  
+  local_20 = *(long *)(in_FS_OFFSET + 0x28);
+  local_28 = 0;
+  local_24 = 0;
+  printf("Stable index # (0-%d)? ",0x11);
+  __isoc99_scanf(&DAT_0040204b,&local_28);
+  if (((int)local_28 < 0) || (0x11 < (int)local_28)) {
+    puts("Invalid stable index");
+    uVar2 = 0;
+  }
+  else if (*(int *)(param_1 + (long)(int)local_28 * 0x10 + 0xc) == 0) {
+    printf("Horse name length (%d-%d)? ",0x10,0x100);
+    __isoc99_scanf(&DAT_0040204b,&local_24);
+    uVar1 = local_28;
+    if ((local_24 < 0x10) || (0x100 < local_24)) {
+      puts("Invalid horse name length");
+      uVar2 = 0;
+    }
+    else {
+      pvVar3 = malloc((long)(local_24 + 1));
+      *(void **)(param_1 + (long)(int)uVar1 * 0x10) = pvVar3;
+      if (*(long *)(param_1 + (long)(int)local_28 * 0x10) == 0) {
+        puts("Failed to allocate memory for horse name");
+        uVar2 = 0;
+      }
+      else {
+        FUN_00401226(*(undefined8 *)(param_1 + (long)(int)local_28 * 0x10),local_24);
+        *(undefined4 *)(param_1 + (long)(int)local_28 * 0x10 + 0xc) = 1;
+        printf("Added horse to stable index %d\n",(ulong)local_28);
+        uVar2 = 1;
+      }
+    }
+  }
+  else {
+    puts("Stable location already in use");
+    uVar2 = 0;
+  }
+  if (local_20 != *(long *)(in_FS_OFFSET + 0x28)) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return uVar2;
+}
+
+
+
+/* ==== FUN_00401551 @ 00401551 ==== */
+
+undefined8 FUN_00401551(long param_1)
+
+{
+  undefined8 uVar1;
+  long in_FS_OFFSET;
+  uint local_14;
+  long local_10;
+  
+  local_10 = *(long *)(in_FS_OFFSET + 0x28);
+  local_14 = 0;
+  printf("Stable index # (0-%d)? ",0x11);
+  __isoc99_scanf(&DAT_0040204b,&local_14);
+  if (((int)local_14 < 0) || (0x11 < (int)local_14)) {
+    puts("Invalid stable index");
+    uVar1 = 0;
+  }
+  else if (*(int *)(param_1 + (long)(int)local_14 * 0x10 + 0xc) == 0) {
+    puts("Stable location not in use");
+    uVar1 = 0;
+  }
+  else {
+    free(*(void **)(param_1 + (long)(int)local_14 * 0x10));
+    *(undefined4 *)(param_1 + (long)(int)local_14 * 0x10 + 0xc) = 0;
+    printf("Removed horse from stable index %d\n",(ulong)local_14);
+    uVar1 = 1;
+  }
+  if (local_10 != *(long *)(in_FS_OFFSET + 0x28)) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return uVar1;
+}
+
+
+
+/* ==== FUN_00401660 @ 00401660 ==== */
+
+bool FUN_00401660(long param_1)
+
+{
+  undefined4 local_10;
+  undefined4 local_c;
+  
+  local_10 = 0;
+  for (local_c = 0; local_c < 0x12; local_c = local_c + 1) {
+    if (*(int *)(param_1 + (long)local_c * 0x10 + 0xc) != 0) {
+      local_10 = local_10 + 1;
+    }
+  }
+  return 4 < local_10;
+}
+
+
+
+/* ==== FUN_004016b1 @ 004016b1 ==== */
+
+undefined8 FUN_004016b1(long param_1)
+
+{
+  int local_c;
+  
+  local_c = 0;
+  while( true ) {
+    if (0x11 < local_c) {
+      return 0;
+    }
+    if ((*(int *)(param_1 + (long)local_c * 0x10 + 0xc) != 0) &&
+       (0x1d < *(int *)(param_1 + (long)local_c * 0x10 + 8))) break;
+    local_c = local_c + 1;
+  }
+  return 1;
+}
+
+
+
+/* ==== FUN_00401715 @ 00401715 ==== */
+
+undefined8 FUN_00401715(long param_1)
+
+{
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+  
+  local_14 = 0;
+  local_10 = 0;
+  for (local_c = 0; local_c < 0x12; local_c = local_c + 1) {
+    if ((*(int *)(param_1 + (long)local_c * 0x10 + 0xc) != 0) &&
+       (local_14 < *(int *)(param_1 + (long)local_c * 0x10 + 8))) {
+      local_14 = *(int *)(param_1 + (long)local_c * 0x10 + 8);
+      local_10 = local_c;
+    }
+  }
+  return *(undefined8 *)(param_1 + (long)local_10 * 0x10);
+}
+
+
+
+/* ==== FUN_004017af @ 004017af ==== */
+
+void FUN_004017af(long param_1)
+
+{
+  int iVar1;
+  undefined4 local_c;
+  
+  for (local_c = 0; local_c < 0x12; local_c = local_c + 1) {
+    if (*(int *)(param_1 + (long)local_c * 0x10 + 0xc) != 0) {
+      iVar1 = rand();
+      *(int *)(param_1 + (long)local_c * 0x10 + 8) =
+           iVar1 % 5 + 1 + *(int *)(param_1 + (long)local_c * 0x10 + 8);
+    }
+  }
+  return;
+}
+
+
+
+/* ==== FUN_00401854 @ 00401854 ==== */
+
+void FUN_00401854(long param_1)
+
+{
+  int iVar1;
+  size_t sVar2;
+  int local_20;
+  int local_1c;
+  int local_18;
+  int local_14;
+  int local_10;
+  
+  for (local_20 = 0; local_20 < 0x12; local_20 = local_20 + 1) {
+    if (*(int *)(param_1 + (long)local_20 * 0x10 + 0xc) == 0) {
+      for (local_10 = 0; local_10 < 0x1e; local_10 = local_10 + 1) {
+        putc(0x20,stdout);
+      }
+      putc(0x7c,stdout);
+    }
+    else {
+      sVar2 = strnlen(*(char **)(param_1 + (long)local_20 * 0x10),0x10);
+      iVar1 = (int)sVar2;
+      for (local_1c = 0; local_1c < *(int *)(param_1 + (long)local_20 * 0x10 + 8);
+          local_1c = local_1c + 1) {
+        putc(0x20,stdout);
+      }
+      for (local_18 = 0; local_18 < iVar1; local_18 = local_18 + 1) {
+        putc((int)*(char *)((long)local_18 + *(long *)(param_1 + (long)local_20 * 0x10)),stdout);
+      }
+      if (iVar1 + *(int *)(param_1 + (long)local_20 * 0x10 + 8) < 0x1e) {
+        for (local_14 = 0; local_14 < (0x1e - *(int *)(param_1 + (long)local_20 * 0x10 + 8)) - iVar1
+            ; local_14 = local_14 + 1) {
+          putc(0x20,stdout);
+        }
+        putc(0x7c,stdout);
+      }
+    }
+    putc(10,stdout);
+  }
+  puts("\n");
+  sleep(1);
+  return;
+}
+
+
+
+/* ==== FUN_00401a39 @ 00401a39 ==== */
+
+void FUN_00401a39(long param_1)
+
+{
+  long in_FS_OFFSET;
+  uint local_18;
+  undefined4 local_14;
+  long local_10;
+  
+  local_10 = *(long *)(in_FS_OFFSET + 0x28);
+  local_18 = 0;
+  local_14 = 0;
+  puts("You may try to take a head start, if you get caught you will be banned from the races!");
+  printf("Stable index # (0-%d)? ",0x11);
+  __isoc99_scanf(&DAT_0040204b,&local_18);
+  if (((int)local_18 < 0) || (0x11 < (int)local_18)) {
+    puts("Invalid stable index");
+  }
+  else {
+    FUN_00401226(*(undefined8 *)(param_1 + (long)(int)local_18 * 0x10),0x10);
+    printf("New spot? ");
+    __isoc99_scanf(&DAT_0040204b,&local_14);
+    *(undefined4 *)(param_1 + (long)(int)local_18 * 0x10 + 8) = local_14;
+    printf("Modified horse in stable index %d\n",(ulong)local_18);
+  }
+  if (local_10 != *(long *)(in_FS_OFFSET + 0x28)) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}
+
+
+
+/* ==== FUN_00401b4d @ 00401b4d ==== */
+
+void FUN_00401b4d(void)
+
+{
+  long in_FS_OFFSET;
+  uint local_1c;
+  FILE *local_18;
+  long local_10;
+  
+  local_10 = *(long *)(in_FS_OFFSET + 0x28);
+  setbuf(stdin,(char *)0x0);
+  setbuf(stdout,(char *)0x0);
+  setbuf(stderr,(char *)0x0);
+  local_18 = fopen("/dev/urandom","r");
+  local_1c = 0;
+  fread(&local_1c,4,1,local_18);
+  fclose(local_18);
+  srand(local_1c);
+  if (local_10 != *(long *)(in_FS_OFFSET + 0x28)) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}
+
+
+
+/* ==== FUN_00401c0c @ 00401c0c ==== */
+
+undefined8 FUN_00401c0c(void)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  long in_FS_OFFSET;
+  undefined4 local_24;
+  int local_20;
+  int local_1c;
+  void *local_18;
+  long local_10;
+  
+  local_10 = *(long *)(in_FS_OFFSET + 0x28);
+  local_18 = malloc(0x120);
+  local_24 = 0;
+  local_20 = 0;
+  FUN_00401b4d();
+  FUN_0040130f(local_18);
+  while (local_20 == 0) {
+    puts("1. Add horse");
+    puts("2. Remove horse");
+    puts("3. Race");
+    puts("4. Exit");
+    printf("Choice: ");
+    __isoc99_scanf(&DAT_0040204b,&local_24);
+    switch(local_24) {
+    case 0:
+      FUN_00401a39(local_18);
+      DAT_004040ec = 1;
+      break;
+    case 1:
+      iVar1 = FUN_0040137f(local_18);
+      if (iVar1 == 0) {
+        local_20 = 1;
+      }
+      break;
+    case 2:
+      iVar1 = FUN_00401551(local_18);
+      if (iVar1 == 0) {
+        local_20 = 1;
+      }
+      break;
+    case 3:
+      if (DAT_004040ec == 0) {
+        iVar1 = FUN_00401660(local_18);
+        if (iVar1 == 0) {
+          puts("Not enough horses to race");
+        }
+        else {
+          while (iVar1 = FUN_004016b1(local_18), iVar1 == 0) {
+            FUN_004017af(local_18);
+            FUN_00401854(local_18);
+          }
+          uVar2 = FUN_00401715(local_18);
+          printf("WINNER: %s\n\n",uVar2);
+          for (local_1c = 0; local_1c < 0x12; local_1c = local_1c + 1) {
+            *(undefined4 *)((long)local_18 + (long)local_1c * 0x10 + 8) = 0;
+          }
+        }
+      }
+      else {
+        puts("You have been caught cheating!");
+        local_20 = 1;
+      }
+      break;
+    case 4:
+      local_20 = 1;
+      break;
+    default:
+      puts("Invalid choice");
+    }
+  }
+  puts("Goodbye!");
+  if (local_10 == *(long *)(in_FS_OFFSET + 0x28)) {
+    return 0;
+  }
+                    /* WARNING: Subroutine does not return */
+  __stack_chk_fail();
+}
+
+
+
+/* ==== FUN_00401e50 @ 00401e50 ==== */
+
+void FUN_00401e50(undefined4 param_1,undefined8 param_2,undefined8 param_3)
+
+{
+  long lVar1;
+  
+  _DT_INIT();
+  lVar1 = 0;
+  do {
+    (*(code *)(&__DT_INIT_ARRAY)[lVar1])(param_1,param_2,param_3);
+    lVar1 = lVar1 + 1;
+  } while (lVar1 != 1);
+  return;
+}
+
+
+
+/* ==== FUN_00401eb0 @ 00401eb0 ==== */
+
+void FUN_00401eb0(void)
+
+{
+  return;
+}
+
+
+
+/* ==== _DT_FINI @ 00401eb4 ==== */
+
+void _DT_FINI(void)
+
+{
+  return;
+}
+
+
+
+/* ==== free @ 00405000 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void free(void *__ptr)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== puts @ 00405008 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int puts(char *__s)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== fread @ 00405010 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+size_t fread(void *__ptr,size_t __size,size_t __n,FILE *__stream)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== fclose @ 00405018 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int fclose(FILE *__stream)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== __stack_chk_fail @ 00405020 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void __stack_chk_fail(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== setbuf @ 00405028 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void setbuf(FILE *__stream,char *__buf)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== system @ 00405030 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int system(char *__command)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== printf @ 00405038 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int printf(char *__format,...)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== strnlen @ 00405040 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+size_t strnlen(char *__string,size_t __maxlen)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== __libc_start_main @ 00405048 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void __libc_start_main(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== srand @ 00405050 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void srand(uint __seed)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== putc @ 00405058 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int putc(int __c,FILE *__stream)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== getchar @ 00405060 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int getchar(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== __gmon_start__ @ 00405068 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void __gmon_start__(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== malloc @ 00405070 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void * malloc(size_t __size)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== fopen @ 00405078 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+FILE * fopen(char *__filename,char *__modes)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== __isoc99_scanf @ 00405080 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void __isoc99_scanf(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== sprintf @ 00405088 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int sprintf(char *__s,char *__format,...)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ==== rand @ 00405090 ==== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int rand(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+

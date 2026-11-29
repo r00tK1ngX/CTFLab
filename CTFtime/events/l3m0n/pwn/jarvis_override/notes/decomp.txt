@@ -1,0 +1,1561 @@
+
+/* ===== _DT_INIT @ 00101000 ===== */
+
+void _DT_INIT(void)
+
+{
+  if (PTR___gmon_start___00104fe8 != (undefined *)0x0) {
+    (*(code *)PTR___gmon_start___00104fe8)();
+  }
+  return;
+}
+
+
+
+/* ===== FUN_00101020 @ 00101020 ===== */
+
+void FUN_00101020(void)
+
+{
+  (*(code *)PTR_00104f18)();
+  return;
+}
+
+
+
+/* ===== __cxa_finalize @ 001011a0 ===== */
+
+void __cxa_finalize(void)
+
+{
+  (*(code *)PTR___cxa_finalize_00104ff8)();
+  return;
+}
+
+
+
+/* ===== free @ 001011b0 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void free(void *__ptr)
+
+{
+  (*(code *)PTR_free_00104f20)();
+  return;
+}
+
+
+
+/* ===== seccomp_init @ 001011c0 ===== */
+
+void seccomp_init(void)
+
+{
+  (*(code *)PTR_seccomp_init_00104f28)();
+  return;
+}
+
+
+
+/* ===== seccomp_rule_add @ 001011d0 ===== */
+
+void seccomp_rule_add(void)
+
+{
+  (*(code *)PTR_seccomp_rule_add_00104f30)();
+  return;
+}
+
+
+
+/* ===== puts @ 001011e0 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int puts(char *__s)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_puts_00104f38)();
+  return iVar1;
+}
+
+
+
+/* ===== seccomp_load @ 001011f0 ===== */
+
+void seccomp_load(void)
+
+{
+  (*(code *)PTR_seccomp_load_00104f40)();
+  return;
+}
+
+
+
+/* ===== strlen @ 00101200 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+size_t strlen(char *__s)
+
+{
+  size_t sVar1;
+  
+  sVar1 = (*(code *)PTR_strlen_00104f48)();
+  return sVar1;
+}
+
+
+
+/* ===== printf @ 00101210 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int printf(char *__format,...)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_printf_00104f50)();
+  return iVar1;
+}
+
+
+
+/* ===== seccomp_release @ 00101220 ===== */
+
+void seccomp_release(void)
+
+{
+  (*(code *)PTR_seccomp_release_00104f58)();
+  return;
+}
+
+
+
+/* ===== alarm @ 00101230 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+uint alarm(uint __seconds)
+
+{
+  uint uVar1;
+  
+  uVar1 = (*(code *)PTR_alarm_00104f60)();
+  return uVar1;
+}
+
+
+
+/* ===== close @ 00101240 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int close(int __fd)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_close_00104f68)();
+  return iVar1;
+}
+
+
+
+/* ===== read @ 00101250 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+ssize_t read(int __fd,void *__buf,size_t __nbytes)
+
+{
+  ssize_t sVar1;
+  
+  sVar1 = (*(code *)PTR_read_00104f70)();
+  return sVar1;
+}
+
+
+
+/* ===== fgets @ 00101260 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+char * fgets(char *__s,int __n,FILE *__stream)
+
+{
+  char *pcVar1;
+  
+  pcVar1 = (char *)(*(code *)PTR_fgets_00104f78)();
+  return pcVar1;
+}
+
+
+
+/* ===== calloc @ 00101270 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void * calloc(size_t __nmemb,size_t __size)
+
+{
+  void *pvVar1;
+  
+  pvVar1 = (void *)(*(code *)PTR_calloc_00104f80)();
+  return pvVar1;
+}
+
+
+
+/* ===== getchar @ 00101280 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int getchar(void)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_getchar_00104f88)();
+  return iVar1;
+}
+
+
+
+/* ===== memcpy @ 00101290 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void * memcpy(void *__dest,void *__src,size_t __n)
+
+{
+  void *pvVar1;
+  
+  pvVar1 = (void *)(*(code *)PTR_memcpy_00104f90)();
+  return pvVar1;
+}
+
+
+
+/* ===== malloc @ 001012a0 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void * malloc(size_t __size)
+
+{
+  void *pvVar1;
+  
+  pvVar1 = (void *)(*(code *)PTR_malloc_00104f98)();
+  return pvVar1;
+}
+
+
+
+/* ===== fflush @ 001012b0 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int fflush(FILE *__stream)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_fflush_00104fa0)();
+  return iVar1;
+}
+
+
+
+/* ===== setvbuf @ 001012c0 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int setvbuf(FILE *__stream,char *__buf,int __modes,size_t __n)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_setvbuf_00104fa8)();
+  return iVar1;
+}
+
+
+
+/* ===== open @ 001012d0 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int open(char *__file,int __oflag,...)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_open_00104fb0)();
+  return iVar1;
+}
+
+
+
+/* ===== __isoc99_scanf @ 001012e0 ===== */
+
+void __isoc99_scanf(void)
+
+{
+  (*(code *)PTR___isoc99_scanf_00104fb8)();
+  return;
+}
+
+
+
+/* ===== exit @ 001012f0 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void exit(int __status)
+
+{
+  (*(code *)PTR_exit_00104fc0)();
+  return;
+}
+
+
+
+/* ===== sleep @ 00101300 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+uint sleep(uint __seconds)
+
+{
+  uint uVar1;
+  
+  uVar1 = (*(code *)PTR_sleep_00104fc8)();
+  return uVar1;
+}
+
+
+
+/* ===== rand @ 00101310 ===== */
+
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int rand(void)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(code *)PTR_rand_00104fd0)();
+  return iVar1;
+}
+
+
+
+/* ===== entry @ 00101320 ===== */
+
+void processEntry entry(undefined8 param_1,undefined8 param_2)
+
+{
+  undefined1 auStack_8 [8];
+  
+  (*(code *)PTR___libc_start_main_00104fd8)
+            (FUN_001027d2,param_2,&stack0x00000008,0,0,param_1,auStack_8);
+  do {
+                    /* WARNING: Do nothing block with infinite loop */
+  } while( true );
+}
+
+
+
+/* ===== FUN_00101350 @ 00101350 ===== */
+
+/* WARNING: Removing unreachable block (ram,0x00101363) */
+/* WARNING: Removing unreachable block (ram,0x0010136f) */
+
+void FUN_00101350(void)
+
+{
+  return;
+}
+
+
+
+/* ===== FUN_00101380 @ 00101380 ===== */
+
+/* WARNING: Removing unreachable block (ram,0x001013a4) */
+/* WARNING: Removing unreachable block (ram,0x001013b0) */
+
+void FUN_00101380(void)
+
+{
+  return;
+}
+
+
+
+/* ===== _FINI_0 @ 001013c0 ===== */
+
+void _FINI_0(void)
+
+{
+  if (DAT_00105048 == '\0') {
+    if (PTR___cxa_finalize_00104ff8 != (undefined *)0x0) {
+      __cxa_finalize(PTR_LOOP_00105008);
+    }
+    FUN_00101350();
+    DAT_00105048 = 1;
+    return;
+  }
+  return;
+}
+
+
+
+/* ===== _INIT_0 @ 00101400 ===== */
+
+void _INIT_0(void)
+
+{
+  FUN_00101380();
+  return;
+}
+
+
+
+/* ===== FUN_00101409 @ 00101409 ===== */
+
+void FUN_00101409(void *param_1,size_t param_2,long param_3)
+
+{
+  size_t sVar1;
+  uint auStack_1b8 [64];
+  uint local_b8 [10];
+  byte *local_90;
+  uint local_88;
+  uint local_84;
+  int local_80;
+  uint local_7c;
+  uint local_78;
+  int local_74;
+  uint local_70;
+  uint local_6c;
+  ulong local_68;
+  void *local_60;
+  size_t local_58;
+  int local_50;
+  int local_4c;
+  uint local_48;
+  uint local_44;
+  uint local_40;
+  uint local_3c;
+  uint local_38;
+  uint local_34;
+  uint local_30;
+  uint local_2c;
+  int local_28;
+  int local_24;
+  ulong local_20;
+  int local_14;
+  size_t local_10;
+  
+  local_b8[0] = 0x6a09e667;
+  local_b8[1] = 0xbb67ae85;
+  local_b8[2] = 0x3c6ef372;
+  local_b8[3] = 0xa54ff53a;
+  local_b8[4] = 0x510e527f;
+  local_b8[5] = 0x9b05688c;
+  local_b8[6] = 0x1f83d9ab;
+  local_b8[7] = 0x5be0cd19;
+  sVar1 = param_2;
+  do {
+    local_58 = sVar1;
+    local_10 = local_58 + 1;
+    sVar1 = local_10;
+  } while (((uint)local_10 & 0x3f) != 0x38);
+  local_58 = local_58 + 9;
+  local_60 = calloc(local_58,1);
+  if (local_60 != (void *)0x0) {
+    memcpy(local_60,param_1,param_2);
+    *(undefined1 *)(param_2 + (long)local_60) = 0x80;
+    local_68 = param_2 << 3;
+    for (local_14 = 0; local_14 < 8; local_14 = local_14 + 1) {
+      *(char *)((long)local_60 + (local_58 - (long)local_14) + -1) =
+           (char)(local_68 >> ((byte)(local_14 << 3) & 0x3f));
+    }
+    for (local_20 = 0; local_20 < local_58; local_20 = local_20 + 0x40) {
+      for (local_24 = 0; local_24 < 0x10; local_24 = local_24 + 1) {
+        local_90 = (byte *)((long)local_60 + (long)(local_24 << 2) + local_20);
+        auStack_1b8[local_24] =
+             (uint)*local_90 << 0x18 | (uint)local_90[1] << 0x10 | (uint)local_90[2] << 8 |
+             (uint)local_90[3];
+      }
+      for (local_28 = 0x10; local_28 < 0x40; local_28 = local_28 + 1) {
+        local_84 = auStack_1b8[local_28 + -0xf] >> 3 ^
+                   (auStack_1b8[local_28 + -0xf] >> 7 | auStack_1b8[local_28 + -0xf] << 0x19) ^
+                   (auStack_1b8[local_28 + -0xf] << 0xe | auStack_1b8[local_28 + -0xf] >> 0x12);
+        local_88 = auStack_1b8[local_28 + -2] >> 10 ^
+                   (auStack_1b8[local_28 + -2] << 0xf | auStack_1b8[local_28 + -2] >> 0x11) ^
+                   (auStack_1b8[local_28 + -2] << 0xd | auStack_1b8[local_28 + -2] >> 0x13);
+        auStack_1b8[local_28] =
+             auStack_1b8[local_28 + -0x10] + local_84 + auStack_1b8[local_28 + -7] + local_88;
+      }
+      local_2c = local_b8[0];
+      local_30 = local_b8[1];
+      local_34 = local_b8[2];
+      local_38 = local_b8[3];
+      local_3c = local_b8[4];
+      local_40 = local_b8[5];
+      local_44 = local_b8[6];
+      local_48 = local_b8[7];
+      for (local_4c = 0; local_4c < 0x40; local_4c = local_4c + 1) {
+        local_6c = (local_3c << 7 | local_3c >> 0x19) ^
+                   (local_3c >> 6 | local_3c << 0x1a) ^ (local_3c >> 0xb | local_3c << 0x15);
+        local_70 = ~local_3c & local_44 ^ local_3c & local_40;
+        local_74 = auStack_1b8[local_4c] +
+                   local_48 + local_6c + local_70 + *(int *)(&DAT_001030a0 + (long)local_4c * 4);
+        local_78 = (local_2c << 10 | local_2c >> 0x16) ^
+                   (local_2c >> 2 | local_2c << 0x1e) ^ (local_2c >> 0xd | local_2c << 0x13);
+        local_7c = local_30 & local_34 ^ (local_30 ^ local_34) & local_2c;
+        local_80 = local_7c + local_78;
+        local_48 = local_44;
+        local_44 = local_40;
+        local_40 = local_3c;
+        local_3c = local_74 + local_38;
+        local_38 = local_34;
+        local_34 = local_30;
+        local_30 = local_2c;
+        local_2c = local_80 + local_74;
+      }
+      local_b8[0] = local_2c + local_b8[0];
+      local_b8[1] = local_30 + local_b8[1];
+      local_b8[2] = local_34 + local_b8[2];
+      local_b8[3] = local_38 + local_b8[3];
+      local_b8[4] = local_3c + local_b8[4];
+      local_b8[5] = local_40 + local_b8[5];
+      local_b8[6] = local_44 + local_b8[6];
+      local_b8[7] = local_48 + local_b8[7];
+    }
+    free(local_60);
+    for (local_50 = 0; local_50 < 8; local_50 = local_50 + 1) {
+      *(char *)(param_3 + (local_50 << 2)) = (char)(local_b8[local_50] >> 0x18);
+      *(char *)(param_3 + (long)(local_50 << 2) + 1) = (char)(local_b8[local_50] >> 0x10);
+      *(char *)(param_3 + (long)(local_50 << 2) + 2) = (char)(local_b8[local_50] >> 8);
+      *(char *)(param_3 + (long)(local_50 << 2) + 3) = (char)local_b8[local_50];
+    }
+    return;
+  }
+                    /* WARNING: Subroutine does not return */
+  exit(1);
+}
+
+
+
+/* ===== FUN_00101961 @ 00101961 ===== */
+
+void FUN_00101961(void *param_1,ulong param_2)
+
+{
+  int iVar1;
+  ulong uVar2;
+  ulong local_10;
+  
+  iVar1 = open("/dev/urandom",0);
+  if (-1 < iVar1) {
+    uVar2 = read(iVar1,param_1,param_2);
+    if (uVar2 == param_2) {
+      close(iVar1);
+      return;
+    }
+    close(iVar1);
+  }
+  for (local_10 = 0; local_10 < param_2; local_10 = local_10 + 1) {
+    iVar1 = rand();
+    *(char *)(local_10 + (long)param_1) = (char)iVar1;
+  }
+  return;
+}
+
+
+
+/* ===== FUN_001019fa @ 001019fa ===== */
+
+void FUN_001019fa(void)
+
+{
+  undefined8 local_14;
+  int local_c;
+  
+  FUN_00101961(&local_14,8);
+  for (local_c = 0; local_c < 8; local_c = local_c + 1) {
+    if (*(char *)((long)&local_14 + (long)local_c) == '\0') {
+      *(undefined1 *)((long)&local_14 + (long)local_c) = 0x2a;
+    }
+  }
+  DAT_001051f0 = local_14;
+  return;
+}
+
+
+
+/* ===== FUN_00101a50 @ 00101a50 ===== */
+
+undefined8 FUN_00101a50(long param_1,int param_2)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  int local_c;
+  
+  iVar1 = param_2;
+  if (param_2 < 0) {
+    iVar1 = param_2 + 7;
+  }
+  local_c = 0;
+  while( true ) {
+    if (iVar1 >> 3 <= local_c) {
+      if ((param_2 % 8 == 0) ||
+         ((int)(uint)*(byte *)(param_1 + (iVar1 >> 3)) >> (8U - (char)(param_2 % 8) & 0x1f) == 0)) {
+        uVar2 = 1;
+      }
+      else {
+        uVar2 = 0;
+      }
+      return uVar2;
+    }
+    if (*(char *)(param_1 + local_c) != '\0') break;
+    local_c = local_c + 1;
+  }
+  return 0;
+}
+
+
+
+/* ===== FUN_00101aea @ 00101aea ===== */
+
+undefined8 FUN_00101aea(void)
+
+{
+  size_t sVar1;
+  char *pcVar2;
+  undefined8 uVar3;
+  undefined1 local_e8 [32];
+  undefined8 local_c8;
+  undefined8 local_c0;
+  undefined1 auStack_b8 [47];
+  char acStack_89 [65];
+  undefined8 local_48;
+  undefined8 local_40;
+  undefined1 local_38;
+  byte local_28 [8];
+  ulong local_20;
+  size_t local_18;
+  int local_c;
+  
+  FUN_00101961(local_28,8);
+  for (local_c = 0; local_c < 8; local_c = local_c + 1) {
+    *(char *)((long)&local_48 + (long)(local_c * 2)) =
+         "0123456789abcdef"[(int)(uint)(local_28[local_c] >> 4)];
+    *(char *)((long)&local_48 + (long)(local_c * 2 + 1)) =
+         "0123456789abcdef"[(int)(local_28[local_c] & 0xf)];
+  }
+  local_38 = 0;
+  puts("[JARVIS] Authenticating caller.");
+  printf("[JARVIS] token: %s\n",&local_48);
+  printf("[JARVIS] reply with S such that sha256(token || S) begins with %d zero bits.\n",0x15);
+  puts("[JARVIS] S: 1-32 printable characters, no whitespace.");
+  printf("auth> ");
+  fflush(stdout);
+  pcVar2 = fgets(acStack_89 + 1,0x40,stdin);
+  if (pcVar2 == (char *)0x0) {
+    uVar3 = 0;
+  }
+  else {
+    local_18 = strlen(acStack_89 + 1);
+    while ((sVar1 = local_18, local_18 != 0 &&
+           ((acStack_89[local_18] == '\n' || (acStack_89[local_18] == '\r'))))) {
+      local_18 = local_18 - 1;
+      acStack_89[sVar1] = '\0';
+    }
+    if ((local_18 == 0) || (0x20 < local_18)) {
+      uVar3 = 0;
+    }
+    else {
+      for (local_20 = 0; local_20 < local_18; local_20 = local_20 + 1) {
+        if ((acStack_89[local_20 + 1] < '!') || (acStack_89[local_20 + 1] == '\x7f')) {
+          return 0;
+        }
+      }
+      local_c8 = local_48;
+      local_c0 = local_40;
+      memcpy(auStack_b8,acStack_89 + 1,local_18);
+      FUN_00101409(&local_c8,local_18 + 0x10,local_e8);
+      uVar3 = FUN_00101a50(local_e8,0x15);
+    }
+  }
+  return uVar3;
+}
+
+
+
+/* ===== FUN_00101d2b @ 00101d2b ===== */
+
+void FUN_00101d2b(void)
+
+{
+  undefined8 uVar1;
+  
+  uVar1 = seccomp_init(0x7fff0000);
+  seccomp_rule_add(uVar1,0,0x3b,0);
+  seccomp_rule_add(uVar1,0,0x142,0);
+  seccomp_load(uVar1);
+  seccomp_release(uVar1);
+  return;
+}
+
+
+
+/* ===== FUN_00101da0 @ 00101da0 ===== */
+
+void FUN_00101da0(long param_1)
+
+{
+  printf("[PROTOCOL] %s v%lu\n",param_1,*(undefined8 *)(param_1 + 0x10));
+  return;
+}
+
+
+
+/* ===== FUN_00101dd6 @ 00101dd6 ===== */
+
+void FUN_00101dd6(undefined8 param_1)
+
+{
+  printf("[COMMAND] Executing: %.24s\n",param_1);
+  return;
+}
+
+
+
+/* ===== FUN_00101e04 @ 00101e04 ===== */
+
+void FUN_00101e04(long param_1)
+
+{
+  printf("[TOKEN] %s auth=%lu\n",param_1,*(undefined8 *)(param_1 + 0x10));
+  return;
+}
+
+
+
+/* ===== FUN_00101e3a @ 00101e3a ===== */
+
+void FUN_00101e3a(long param_1)
+
+{
+  ssize_t sVar1;
+  undefined1 local_98 [128];
+  int local_18;
+  int local_14;
+  long *local_10;
+  
+  local_10 = (long *)(param_1 + 0x10);
+  if (*local_10 == -0x63b1e84c5a2d97f1) {
+    local_14 = open("/app/flag.txt",0);
+    if (local_14 < 0) {
+      puts("[JARVIS] Core override failed - flag offline.");
+    }
+    else {
+      sVar1 = read(local_14,local_98,0x7f);
+      local_18 = (int)sVar1;
+      if (0 < local_18) {
+        local_98[local_18] = 0;
+      }
+      close(local_14);
+      printf("[JARVIS] Core override: %s\n",local_98);
+    }
+  }
+  else {
+    puts("[JARVIS] Authorisation word rejected.");
+  }
+  return;
+}
+
+
+
+/* ===== FUN_00101f16 @ 00101f16 ===== */
+
+void FUN_00101f16(void)
+
+{
+  puts("[JARVIS] Override sequence initiated...");
+  sleep(1);
+  puts("[JARVIS] Scanning Stark core...");
+  sleep(1);
+  puts("[JARVIS] Core authorisation: L3m0n{5d0b8e14c7a36f92014bd8e3fa7c6520}");
+  puts("[JARVIS] Relay closed.");
+  return;
+}
+
+
+
+/* ===== FUN_00101f71 @ 00101f71 ===== */
+
+void FUN_00101f71(void)
+
+{
+  int iVar1;
+  void *__buf;
+  long lVar2;
+  
+  if (DAT_001051e0 < 0x10) {
+    __buf = malloc(0x20);
+    if (__buf == (void *)0x0) {
+      puts("Allocation failed!");
+    }
+    else {
+      printf("Protocol name: ");
+      read(0,__buf,0x10);
+      printf("Version: ");
+      iVar1 = __isoc99_scanf(&DAT_00103428,(long)__buf + 0x10);
+      if (iVar1 != 1) {
+                    /* WARNING: Subroutine does not return */
+        exit(0);
+      }
+      getchar();
+      *(code **)((long)__buf + 0x18) = FUN_00101da0;
+      lVar2 = (long)DAT_001051e0;
+      DAT_001051e0 = DAT_001051e0 + 1;
+      *(void **)(&DAT_00105060 + lVar2 * 8) = __buf;
+      puts("Protocol registered.");
+    }
+  }
+  else {
+    puts("Max protocols reached!");
+  }
+  return;
+}
+
+
+
+/* ===== FUN_0010207e @ 0010207e ===== */
+
+void FUN_0010207e(void)
+
+{
+  void *__buf;
+  long lVar1;
+  
+  if (DAT_001051e4 < 0x10) {
+    __buf = malloc(0x28);
+    if (__buf == (void *)0x0) {
+      puts("Allocation failed!");
+    }
+    else {
+      printf("Command: ");
+      read(0,__buf,0x18);
+      *(undefined8 *)((long)__buf + 0x18) = DAT_001051f0;
+      *(code **)((long)__buf + 0x20) = FUN_00101dd6;
+      lVar1 = (long)DAT_001051e4;
+      DAT_001051e4 = DAT_001051e4 + 1;
+      *(void **)(&DAT_001050e0 + lVar1 * 8) = __buf;
+      puts("Command issued.");
+    }
+  }
+  else {
+    puts("Max commands reached!");
+  }
+  return;
+}
+
+
+
+/* ===== FUN_00102150 @ 00102150 ===== */
+
+void FUN_00102150(void)
+
+{
+  int iVar1;
+  void *__buf;
+  long lVar2;
+  
+  if (DAT_001051e8 < 0x10) {
+    __buf = malloc(0x20);
+    if (__buf == (void *)0x0) {
+      puts("Allocation failed!");
+    }
+    else {
+      printf("Token code: ");
+      read(0,__buf,0x10);
+      printf("Auth code: ");
+      iVar1 = __isoc99_scanf(&DAT_00103428,(long)__buf + 0x10);
+      if (iVar1 != 1) {
+                    /* WARNING: Subroutine does not return */
+        exit(0);
+      }
+      getchar();
+      *(code **)((long)__buf + 0x18) = FUN_00101e04;
+      lVar2 = (long)DAT_001051e8;
+      DAT_001051e8 = DAT_001051e8 + 1;
+      *(void **)(&DAT_00105160 + lVar2 * 8) = __buf;
+      puts("Token generated.");
+    }
+  }
+  else {
+    puts("Max tokens reached!");
+  }
+  return;
+}
+
+
+
+/* ===== FUN_0010225d @ 0010225d ===== */
+
+void FUN_0010225d(void)
+
+{
+  int iVar1;
+  int local_c;
+  
+  printf("Token index: ");
+  iVar1 = __isoc99_scanf(&DAT_001034bd,&local_c);
+  if (iVar1 != 1) {
+                    /* WARNING: Subroutine does not return */
+    exit(0);
+  }
+  getchar();
+  if (((local_c < 0) || (DAT_001051e8 <= local_c)) ||
+     (*(long *)(&DAT_00105160 + (long)local_c * 8) == 0)) {
+    puts("Invalid token index!");
+  }
+  else {
+    free(*(void **)(&DAT_00105160 + (long)local_c * 8));
+    puts("Token revoked.");
+  }
+  return;
+}
+
+
+
+/* ===== FUN_0010231f @ 0010231f ===== */
+
+void FUN_0010231f(void *param_1,uint param_2)
+
+{
+  read(0,param_1,(ulong)param_2);
+  return;
+}
+
+
+
+/* ===== FUN_00102349 @ 00102349 ===== */
+
+void FUN_00102349(void)
+
+{
+  int iVar1;
+  int local_10;
+  int local_c;
+  
+  printf("Command index: ");
+  iVar1 = __isoc99_scanf(&DAT_001034bd,&local_c);
+  if (iVar1 != 1) {
+                    /* WARNING: Subroutine does not return */
+    exit(0);
+  }
+  getchar();
+  if (((local_c < 0) || (DAT_001051e4 <= local_c)) ||
+     (*(long *)(&DAT_001050e0 + (long)local_c * 8) == 0)) {
+    puts("Invalid command index!");
+  }
+  else {
+    printf("Payload length: ");
+    iVar1 = __isoc99_scanf(&DAT_001034bd,&local_10);
+    if (iVar1 != 1) {
+                    /* WARNING: Subroutine does not return */
+      exit(0);
+    }
+    getchar();
+    if (local_10 < 0x19) {
+      printf("New command data: ");
+      FUN_0010231f(*(undefined8 *)(&DAT_001050e0 + (long)local_c * 8),local_10);
+      puts("Command updated.");
+    }
+    else {
+      puts("Payload exceeds command buffer.");
+    }
+  }
+  return;
+}
+
+
+
+/* ===== FUN_00102485 @ 00102485 ===== */
+
+void FUN_00102485(void)
+
+{
+  int iVar1;
+  int local_c;
+  
+  printf("Protocol index: ");
+  iVar1 = __isoc99_scanf(&DAT_001034bd,&local_c);
+  if (iVar1 != 1) {
+                    /* WARNING: Subroutine does not return */
+    exit(0);
+  }
+  getchar();
+  if (((local_c < 0) || (DAT_001051e0 <= local_c)) ||
+     (*(long *)(&DAT_00105060 + (long)local_c * 8) == 0)) {
+    puts("Invalid protocol index!");
+  }
+  else {
+    printf("[PROTOCOL] active: %s\n",*(undefined8 *)(&DAT_00105060 + (long)local_c * 8));
+  }
+  return;
+}
+
+
+
+/* ===== FUN_00102547 @ 00102547 ===== */
+
+void FUN_00102547(void)
+
+{
+  int iVar1;
+  int local_c;
+  
+  printf("Command index: ");
+  iVar1 = __isoc99_scanf(&DAT_001034bd,&local_c);
+  if (iVar1 != 1) {
+                    /* WARNING: Subroutine does not return */
+    exit(0);
+  }
+  getchar();
+  if (((local_c < 0) || (DAT_001051e4 <= local_c)) ||
+     (*(long *)(&DAT_001050e0 + (long)local_c * 8) == 0)) {
+    puts("Invalid command index!");
+  }
+  else {
+    printf("[COMMAND] queued: %.32s\n",*(undefined8 *)(&DAT_001050e0 + (long)local_c * 8));
+  }
+  return;
+}
+
+
+
+/* ===== FUN_00102609 @ 00102609 ===== */
+
+void FUN_00102609(void)
+
+{
+  int iVar1;
+  int local_c;
+  
+  printf("Command index: ");
+  iVar1 = __isoc99_scanf(&DAT_001034bd,&local_c);
+  if (iVar1 != 1) {
+                    /* WARNING: Subroutine does not return */
+    exit(0);
+  }
+  getchar();
+  if (((local_c < 0) || (DAT_001051e4 <= local_c)) ||
+     (*(long *)(&DAT_001050e0 + (long)local_c * 8) == 0)) {
+    puts("Invalid command index!");
+  }
+  else if (*(long *)(*(long *)(&DAT_001050e0 + (long)local_c * 8) + 0x18) == DAT_001051f0) {
+    (**(code **)(*(long *)(&DAT_001050e0 + (long)local_c * 8) + 0x20))
+              (*(undefined8 *)(&DAT_001050e0 + (long)local_c * 8));
+  }
+  else {
+    puts("[JARVIS] Command block failed its integrity check. Not dispatching.");
+  }
+  return;
+}
+
+
+
+/* ===== FUN_0010270e @ 0010270e ===== */
+
+void FUN_0010270e(void)
+
+{
+  puts("\n=== STARK INDUSTRIES JARVIS AI CORE ===");
+  puts("1. Register Protocol");
+  puts("2. Issue Command");
+  puts("3. Generate Token");
+  puts("4. Revoke Token");
+  puts("5. Edit Command");
+  puts("6. Show Protocol");
+  puts("7. Show Command");
+  puts("8. Execute Command");
+  puts("9. Override Core");
+  puts("10. Exit");
+  printf("> ");
+  return;
+}
+
+
+
+/* ===== FUN_001027d2 @ 001027d2 ===== */
+
+undefined8 FUN_001027d2(void)
+
+{
+  int iVar1;
+  undefined4 local_c;
+  
+  setvbuf(stdout,(char *)0x0,2,0);
+  setvbuf(stdin,(char *)0x0,2,0);
+  setvbuf(stderr,(char *)0x0,2,0);
+  alarm(0xf0);
+  FUN_00101d2b();
+  puts("=== STARK INDUSTRIES JARVIS AI CORE ===");
+  iVar1 = FUN_00101aea();
+  if (iVar1 == 0) {
+    puts("\n[JARVIS] Caller not authenticated. Closing link.");
+  }
+  else {
+    puts("\n[JARVIS] Caller authenticated.");
+    FUN_001019fa();
+    while( true ) {
+      FUN_0010270e();
+      iVar1 = __isoc99_scanf(&DAT_001034bd,&local_c);
+      if (iVar1 < 1) break;
+      getchar();
+      switch(local_c) {
+      default:
+        puts("Invalid choice.");
+        break;
+      case 1:
+        FUN_00101f71();
+        break;
+      case 2:
+        FUN_0010207e();
+        break;
+      case 3:
+        FUN_00102150();
+        break;
+      case 4:
+        FUN_0010225d();
+        break;
+      case 5:
+        FUN_00102349();
+        break;
+      case 6:
+        FUN_00102485();
+        break;
+      case 7:
+        FUN_00102547();
+        break;
+      case 8:
+        FUN_00102609();
+        break;
+      case 9:
+        FUN_00101f16();
+        break;
+      case 10:
+                    /* WARNING: Subroutine does not return */
+        exit(0);
+      }
+    }
+  }
+  return 0;
+}
+
+
+
+/* ===== _DT_FINI @ 00102984 ===== */
+
+void _DT_FINI(void)
+
+{
+  return;
+}
+
+
+
+/* ===== free @ 00106000 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void free(void *__ptr)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== seccomp_init @ 00106008 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void seccomp_init(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== __libc_start_main @ 00106010 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void __libc_start_main(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== _ITM_deregisterTMCloneTable @ 00106018 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void _ITM_deregisterTMCloneTable(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== seccomp_rule_add @ 00106020 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void seccomp_rule_add(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== puts @ 00106028 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int puts(char *__s)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== seccomp_load @ 00106030 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void seccomp_load(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== strlen @ 00106038 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+size_t strlen(char *__s)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== printf @ 00106040 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int printf(char *__format,...)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== seccomp_release @ 00106048 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void seccomp_release(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== alarm @ 00106050 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+uint alarm(uint __seconds)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== close @ 00106058 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int close(int __fd)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== read @ 00106060 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+ssize_t read(int __fd,void *__buf,size_t __nbytes)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== fgets @ 00106068 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+char * fgets(char *__s,int __n,FILE *__stream)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== calloc @ 00106070 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void * calloc(size_t __nmemb,size_t __size)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== getchar @ 00106078 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int getchar(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== __gmon_start__ @ 00106080 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void __gmon_start__(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== memcpy @ 00106088 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void * memcpy(void *__dest,void *__src,size_t __n)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== malloc @ 00106090 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void * malloc(size_t __size)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== fflush @ 00106098 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int fflush(FILE *__stream)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== setvbuf @ 001060a0 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int setvbuf(FILE *__stream,char *__buf,int __modes,size_t __n)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== open @ 001060a8 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int open(char *__file,int __oflag,...)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== __isoc99_scanf @ 001060b0 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void __isoc99_scanf(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== exit @ 001060b8 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+void exit(int __status)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== _ITM_registerTMCloneTable @ 001060c0 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void _ITM_registerTMCloneTable(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== sleep @ 001060c8 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+uint sleep(uint __seconds)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== rand @ 001060d0 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Unknown calling convention -- yet parameter storage is locked */
+
+int rand(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+
+
+/* ===== __cxa_finalize @ 001060d8 ===== */
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void __cxa_finalize(void)
+
+{
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

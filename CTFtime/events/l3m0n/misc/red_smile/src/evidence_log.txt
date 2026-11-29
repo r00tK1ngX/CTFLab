@@ -1,0 +1,35 @@
+CBI EVIDENCE CUSTODY LOG                                  CASE 06-1147
+======================================================================
+
+ITEM    DESCRIPTION                                      STATUS
+------  -----------------------------------------------  ----------------
+EX-01   Swabs, north wall paint (x6)                     DESTROYED 2011 *
+EX-02   Swabs, paint runs at foot of wall (tent 1)       DESTROYED 2011 *
+EX-03   Knife block, kitchen (7 knives), untested        DESTROYED 2011 *
+EX-04   Victim's mobile phone                            DESTROYED 2011 *
+EX-05   Answering machine tape, hallway                  DESTROYED 2011 *
+EX-06   Fibre lifts, living room carpet                  DESTROYED 2011 *
+EX-07   Latent lifts, front door (x3)                    DESTROYED 2011 *
+EX-08   Wine glasses (x2), kitchen sink                  DESTROYED 2011 *
+EX-09   Matchbook, Starlite Motor Lodge, "12" inside     DESTROYED 2011 *
+EX-10   Victim's diary, 2006                             DESTROYED 2011 *
+EX-11   Receipts from victim's purse (x9)                DESTROYED 2011 *
+EX-12   Paint sample, north wall, for comparison         DESTROYED 2011 *
+EX-13   Scene photographs, film, rolls 1-2               DESTROYED 2011 *
+EX-14   Scene photograph, digital, north wall            ARCHIVED
+EX-15   Index card, floor at tent 2                      NEVER RECEIVED
+
+  * Evidence store B2 flooded 14 Jun 2011. All physical items lost.
+
+
+CUSTODY HISTORY -- EX-14
+------------------------
+2006-11-05 09:42  Captured. FIU camera 3.
+2006-11-05 16:20  Received by CBI Records, Sacramento.
+                  SHA-256 at intake: 17a802b1edb68c817cb0f79e6d58054fb205512b015ecde272086f2e538127b4
+2006-11-15 10:05  Print issued to SSA H. Voss.
+2011-06-14        Store B2 flood. EX-14 unaffected (digital record).
+2014-08-02 22:51  Opened by J. KELLER, Records. Reason: (none entered)
+2019-03-11 03:00  Migrated to ARCHIVE/NG.
+2019-03-11 03:00  Post-migration check: FAILED. Viewer cannot open item.
+2026-09-21 08:30  Pulled for cold case review.

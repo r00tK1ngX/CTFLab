@@ -1,0 +1,13 @@
+# 📝 RECON NOTES: GATEWAY (BLOCKCHAIN)
+- **Target URL / Host:** 34.116.80.78
+- **Port / Service:** 31337 (TCP / Netcat challenge coordinator), 8545 (EVM Anvil RPC)
+- **Category:** Blockchain / Smart Contract Security
+- **Team Ticket:** `DTU_CTF`
+- **Initial Clues & Analysis:**
+  - `Gate.sol` has 3 clearance doors:
+    - Door 1: `enter()` enforces `require(tx.origin != msg.sender)` — must be triggered through a deployed intermediate smart contract.
+    - Door 2: `receive() external payable` enforces `require(stepped)` and `require(msg.value > 0)` — contract must forward ether (e.g. 0.01 ETH).
+    - Door 3: `claim(bytes32 _password)` checks `_password == password`. Password is initialized in constructor as `keccak256(abi.encodePacked("gateway to the flag"))` = `0x90cd83d75da724f03cbd4c1bd73dbfca4325ab5c4930082484b6f6aa9234d70b`, directly readable from storage slot 1.
+  - Setup contract: `Setup.sol` checks `gate.solved()`.
+  - Netcat returns raw flag: `CSS{B451C_BL0CKCH41N_5K1LL5}`.
+  - Final CTFd submission format: `CSSCTF{CSS{...}}` -> `CSSCTF{CSS{B451C_BL0CKCH41N_5K1LL5}}`.

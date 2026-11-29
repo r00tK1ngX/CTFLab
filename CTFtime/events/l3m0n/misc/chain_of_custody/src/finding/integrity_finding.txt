@@ -1,0 +1,46 @@
+CALIFORNIA BUREAU OF INVESTIGATION
+Records -- Integrity Unit
+Finding IF-2026-0417, record FP-08-0212
+======================================================================
+
+Opened on the review's statement that a file in FP-08-0212 was changed
+after it was made, citing the time and the name below.
+
+File        D:\FoundProperty\FP-08-0212\NB2\NB2_P04.TIF
+            (notebook 2, page 4)
+Changed     2014-08-02 23:22:26 local, Saturday 2 August 2014. The file's own
+            record has said 14 March 2008 ever since.
+Person      MIRIAM TESSARO, badge 1187, Records (Imaging). In the Imaging
+            Room from 23:12 to 23:33 that night.
+
+Finding reference   7667c0fdbaa8583479e71b5c32b50713
+
+Quote the reference in anything that follows from this finding.
+
+
+Notes
+-----
+- The 2014 integrity check in the item history (23:34, account jkeller)
+  re-baselined the collection's manifest after the change. The 2019
+  migration checked against that baseline, not the 2008 one.
+- Badge 2219, JONAH KELLER, left the annex at 22:58. The jkeller account
+  was still in use at 23:07 (the tip line register, TL-1164A) and at
+  23:34.
+- The weekly backup tape of Fri 01 Aug 2014 still holds the page as it
+  was made. It has been restored from the tape; the transcription is
+  below. On the drive, the page is blank below its date line.
+
+
+Transcription -- notebook 2, page 4, as restored
+------------------------------------------------
+  4 Oct.  Records counter again, for the 05-0877 file. Same clerk as in
+  August. TESSARO on her badge. Before I had said a word about why I was
+  there, she asked whether I was still talking to "my friend from the
+  Valley."
+
+  I have not told anyone at the Bureau that I have a source. Not one
+  person.
+
+  Not taking any of it to them now. Copies to the box.
+
+  V.A. says she can find out who the clerk calls. Friday.

@@ -1,0 +1,11 @@
+# 📝 RECON NOTES: absurd_admin (WEB)
+- **Target URL / Host:** https://first-flag-absurd-admin.netlify.app/
+- **Platform:** CTFd (Challenge ID: 12 - [DEMO] Absurd Admin)
+- **Technology Stack:** SvelteKit + Netlify Edge / Serverless Functions
+- **Credentials / Leaks:** Default credentials provided on /login: `guest` / `guest67`
+- **Vulnerability Mechanics:**
+  - Upon logging in as `guest`, the server issues cookie: `Set-Cookie: logged_in=guest; Path=/; HttpOnly; SameSite=Lax`
+  - The cookie is completely unsigned, unencrypted plaintext.
+  - The application logic blindly checks `cookies.get('logged_in') == 'admin'`.
+  - Forging cookie `logged_in=admin` on request to `/` directly reveals the flag in SSR data.
+- **Flag Captured:** `FirstFlag{ch0c0lat3CH1PCookie5}`

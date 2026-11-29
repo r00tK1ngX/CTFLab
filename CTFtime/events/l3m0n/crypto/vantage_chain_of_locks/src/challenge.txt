@@ -1,0 +1,105 @@
+TRANSMISSION LOG -- VANTAGE ARRAY, STATION 12
+==============================================
+
+Vantage Array Station 12 caught something at oh-four-hundred that its own
+star charts said couldn't be there: a signal bearing the exact spectral
+signature of a star catalogued as extinguished nine cycles ago.
+
+The transmission arrived in seven distinct passes. Analysts quickly
+realized these weren't seven copies of the same message -- they were
+seven locks, nested one inside the next. Whoever built this signal left
+no keys lying around in the margins. Instead, each pass, once opened,
+spoke its own name: the plaintext you recover from one lock IS the key
+that opens the next. There is no guessing required and no hidden trick
+beyond that chain -- solve each stage cleanly, in order, and the next
+door opens itself.
+
+The first lock has no key at all. It doesn't need one. It's built on a
+fixed grid, the same grid every array in the sector is trained to check
+first: a small square of coordinates, six rows and six columns, holding
+every letter and digit an operator might need to send. Whatever comes
+out of that grid is the key to the second lock -- feed it forward and
+keep going.
+
+Officers on duty made a note worth keeping: everything in this
+transmission, from the first lock to the last, is built over the same
+36-symbol alphabet -- the 26 letters plus the ten digits, `a` through `9`,
+in that order. No stage ever leaves that alphabet, and no stage ever
+needs a key from anywhere outside the chain itself.
+
+The array's own duty log also records the grid layout below, for
+reference, in case Station 12's grid ever needs to be rebuilt from
+scratch.
+
+OBJECTIVE: Recover the transmission's final flag. Format: L3m0n{}
+
+----------------------------------------------------------------------
+
+REFERENCE -- STATION 12 STANDARD GRID (rows/cols numbered 1-6)
+----------------------------------------------------------------
+  row 1: abcdef
+  row 2: ghijkl
+  row 3: mnopqr
+  row 4: stuvwx
+  row 5: yz0123
+  row 6: 456789
+
+----------------------------------------------------------------------
+
+LOCK ONE -- no key required
+-----------------------------
+13 33 31 15 42
+
+Decode this against the Station 12 grid above (row digit, then column
+digit, per pair). Whatever word falls out is the key to Lock Two.
+
+LOCK TWO
+----------
+R8XWTT
+
+A repeating-key cipher, keyed by whatever Lock One gave you. Decode it,
+and that plaintext becomes the key to Lock Three.
+
+LOCK THREE
+------------
+TKH0RG
+
+A simple uniform shift over the 36-symbol alphabet. The shift amount
+isn't a secret number -- it's sitting in plain sight in the length of
+the last word you recovered. Decode it, and that plaintext becomes the
+key to Lock Four.
+
+LOCK FOUR
+-----------
+1f1003060d13
+
+Hex bytes. XOR them against the previous key, treated as raw ASCII bytes,
+repeating as needed. Decode it, and that plaintext becomes the key to
+Lock Five.
+
+LOCK FIVE
+-----------
+TOMREE
+
+A columnar transposition. The keyword is whatever Lock Four gave you --
+its letters, sorted alphabetically, tell you the order to read the
+columns back in. Decode it, and that plaintext becomes the key to Lock
+Six.
+
+LOCK SIX
+----------
+QC120R8LCVK
+
+An affine cipher over the 36-symbol alphabet: E(x) = a*x + b (mod 36).
+The multiplier isn't picked from nowhere -- it's exactly one less than
+the shift number you already used back at Lock Three. The additive
+constant isn't arbitrary either: sum the alphabet position (0-35) of
+every symbol in your previous key, and reduce mod 36. Decode it, and
+that plaintext becomes the key to the seventh and final lock.
+
+LOCK SEVEN
+--------------------------------
+O9LGMH3SNU0I8QHRKAMDPZMHKILP5KAX
+
+One more repeating-key pass, keyed by whatever Lock Six gave you. What
+comes out is the flag's contents. Wrap it as L3m0n{...} and you're done.

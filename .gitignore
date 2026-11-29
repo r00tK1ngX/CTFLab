@@ -1,0 +1,67 @@
+# CTFLab — keep heavy forensics artifacts out of git
+*.img
+*.img.xz
+*.raw
+*.dd
+*.vmdk
+*.pcap
+*.pcapng
+*.cap
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.xz
+*.bin
+*.blob
+*.iso
+*.sav
+*.wav
+*.mp3
+*.mp4
+*.iso
+# python / tooling noise
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+# never commit looted flags by accident (they live in the challenge dirs already)
+# active contest flags (remove after contest closes)
+CTFtime/events/PointerOverflowCTF/**/flag.txt
+# rust/cargo build output (harness local rebuild)
+target/
+
+# heavy reverse / game / binary dumps & downloaded RE tools
+*.dll
+*.exe
+*.so
+*.so.*
+*.dylib
+*.dat
+*.assets
+*.assets.resS
+unity default resources
+dump_isil/
+dump_cs/
+il2cpp_data/
+*_Data/
+CTFtime/events/*/tools/
+
+# extracted forensic filesystems & temp brute-force artifacts
+extracted/
+fs0/
+CTFtime/events/CSS_CTF_2026/forensics/signal_fracture/src/2
+CSS_CTF_2026/colour_shift/
+CTFtime/events/CSS_CTF_2026/forensics/colour_shift/*.png
+CTFtime/events/CSS_CTF_2026/forensics/colour_shift/src/*.png
+!CTFtime/events/CSS_CTF_2026/forensics/colour_shift/src/colorshiftctf_new.png
+
+# local root convenience symlink
+/l3m0n
+
+# wargame SSH private keys (trigger GitHub Push Protection)
+OverTheWire/Bandit/open_ssh_private_key
+OverTheWire/Bandit/ssh_key_bandit26
+OverTheWire/Bandit/sshkey.private_bandit14
